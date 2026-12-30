@@ -2,6 +2,8 @@
 
 A small web app that builds a random core workout of about 5 minutes. It is designed for an iPhone home screen, with no account and no tracking.
 
+**[Open the app](https://roundangle.github.io/workout_core_public/)**
+
 ![Illustration of the dead bug exercise](images/08_dead_bug.jpg)
 
 ## How it works
@@ -15,7 +17,7 @@ A small web app that builds a random core workout of about 5 minutes. It is desi
 
 ## Using it on an iPhone
 
-1. Open the app's web address in Safari.
+1. Open [the app](https://roundangle.github.io/workout_core_public/) in Safari.
 2. Tap **Share**, then **Add to Home Screen**.
 3. Turn silent mode off, or you won't hear the tones or voice.
 
