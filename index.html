@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="Core">
+<title>Core Workout</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="home">
+  <h1>Core Workout</h1>
+  <p>7 exercises, about 5 minutes.</p>
+  <p class="note">Turn silent mode off, or you won't hear anything.</p>
+  <label><input type="checkbox" id="band"> I have my resistance band set up</label>
+  <h2>Today's exercises</h2>
+  <ol id="list"></ol>
+  <button id="shuffle">Reshuffle</button>
+  <button id="start" class="primary">Start</button>
+</main>
+
+<main id="workout" hidden>
+  <div id="count"></div>
+  <div id="phase"></div>
+  <div id="time"></div>
+  <div id="track"><div id="bar"></div></div>
+  <img id="picture" alt="">
+  <h2 id="name"></h2>
+  <p id="text"></p>
+  <div class="row">
+    <button id="pause">Pause</button>
+    <button id="skip">Skip</button>
+  </div>
+  <button id="quit" class="quiet">End workout</button>
+</main>
+
+<script src="settings.js"></script>
+<script src="exercises.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
