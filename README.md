@@ -46,3 +46,7 @@ The exercises themselves are in `exercises.js`.
 ## A note on safety
 
 This is general exercise information, not medical advice. Stop if something hurts, and check with a professional first if you have an injury or health condition.
+
+## License
+
+[MIT](LICENSE), except for the voice clips in `audio/`. Those were made with a macOS system voice and are not covered by the license.
